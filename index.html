@@ -9,70 +9,65 @@
     <link rel="canonical" href="https://github.com/maoyeedy/">
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;800&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;800&display=swap" media="print" onload="this.media='all'">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         body {
             display: flex;
-            flex-direction: column;
             justify-content: center;
             align-items: center;
-            gap: 2.5rem;
             height: 100vh;
-            background: #0a0a0a;
-            overflow: hidden;
+            margin: 0;
+            /* font-family: sans-serif; */
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 2rem;
         }
 
-        h1 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 800;
-            font-size: clamp(6rem, 20vw, 16rem);
-            color: transparent;
-            background: linear-gradient(135deg, #6366f1, #ec4899, #f59e0b);
-            background-size: 200% 200%;
-            -webkit-background-clip: text;
-            background-clip: text;
-            animation: shift 6s ease-in-out infinite;
-            letter-spacing: -0.03em;
-            user-select: none;
-        }
+        .card {
+            background-color: white;
+            border-radius: 20px;
+            padding: 20px;
+            /* text-align: center; */
+            filter: drop-shadow(rgba(0, 0, 0, 0.1) 5px 5px 10px);
 
-        p {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 400;
-            font-size: clamp(1rem, 2.5vw, 1.5rem);
-            color: #8a8a8a;
-            letter-spacing: 0.02em;
         }
 
         a {
-            color: #a5b4fc;
+            color: cornflowerblue;
+            /* text-decoration: none; */
             text-decoration: none;
-            border-bottom: 1px solid #6366f1;
+            font-weight: bold;
         }
 
         a:hover {
-            color: #ec4899;
-            border-bottom-color: #ec4899;
+            text-decoration: underline;
         }
 
-        @keyframes shift {
-            0%, 100% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin: .5em 0;
         }
     </style>
 </head>
 
 <body>
-    <h1>maoyeedy</h1>
-    <p>redirecting to <a href="https://github.com/maoyeedy/">github.com/maoyeedy</a></p>
+    <div class="card">
+        <h1>maoyeedy</h1>
+        <ul>
+            <li><a href="https://github.com/maoyeedy/">Github Page</a></li>
+            <li><a href="https://maoyeedy-portfolio.pages.dev/">Portfolio Page</a></li>
+            <li><a href="https://maoyeedy-html.pages.dev/">HTML Playground</a></li>
+            <!-- <li><a href="https://portfolio.maoyeedy.cyou/">Portfolio Page</a></li> -->
+            <!-- <li><a href="https://maoyeedy-blog-astro.pages.dev/">Blog Page in English</a></li> -->
+            <!-- <li><a href="https://maoyeedy.notion.site/">Blog Page in English</a></li> -->
+            <!-- <li><a href="https://maoyeedy.notion.site/Yeedy-s-Blog-CN-a4df3c3875b04ba3a96bae5954827bda?pvs=4">Blog Page in Chinese</a></li> -->
+        </ul>
+    </div>
     <script>window.location.replace("https://github.com/maoyeedy/");</script>
 </body>
 
